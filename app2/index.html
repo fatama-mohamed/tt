@@ -198,6 +198,7 @@ function draw(el,b){
  if(empty&&!gh){gh=sheet();gh.className='ghost';gh.style.zIndex=1.5;gh.style.pointerEvents='none';const gg=gh.getContext('2d');
   gg.save();gg.globalAlpha=.13;pasta(gg,MENU[0].items[0][0]);gg.restore();el.append(gh)}
  if(!empty&&gh)gh.remove();
+ if(!empty)el.querySelector('span')?.remove();
  if(empty&&!el.querySelector('span'))el.insertAdjacentHTML('beforeend','<span class="f" style="z-index:9">اختاري مكرونتك وابدئي التشكيل ❤️</span>')}
 function render(){
  const m=MENU[step],k=keys[step];
