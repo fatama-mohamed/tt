@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T&amp;T — قهوة على مزاجك</title>
+<meta name="description" content="T&amp;T — محمصة قهوة في القاهرة. ست نكهات، تحميص عربي على دفعات صغيرة، وكوباية بتبنيها بنفسك. توصيل في ٤٨ ساعة.">
+<meta name="theme-color" content="#FBF9F6">
+<link rel="preload" href="fonts/fonts.css" as="style">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="fonts/amiri.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="T&amp;T">
+    <span class="brand__mark">T<span class="brand__amp">&amp;</span>T</span>
+    <span class="brand__sub">COFFEE</span>
+  </a>
+  <nav class="nav__links" aria-label="التنقل">
+    <a href="#flavours">النكهات</a>
+    <a href="#builder">ابنِ كوبايتك</a>
+    <a href="#loyalty">الاشتراك</a>
+    <a href="#faq">أسئلة</a>
+  </nav>
+  <a class="btn btn--dark btn--sm" href="#cta"><span>اطلب دلوقتي</span><span class="btn__dot" aria-hidden="true">←</span></a>
+</header>
+
+<main id="top">
+
+  <!-- 1. HERO -->
+  <section class="hero">
+    <div class="hero__grid">
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="dot"></span> محمصة T&amp;T — القاهرة</p>
+        <h1 class="h1">كوبايتك على مزاجك</h1>
+        <p class="h1__en" dir="ltr"><em>your cup, your call.</em></p>
+        <p class="lede">ست نكهات، تحميص عربي على دفعات صغيرة، وتوصيل من المحمصة على باب البيت في ٤٨ ساعة. من غير وسيط، ومن غير مخزون قديم على الرف.</p>
+        <div class="hero__cta">
+          <a class="btn btn--dark" href="#builder"><span>ابنِ كوبايتك</span><span class="btn__dot" aria-hidden="true">←</span></a>
+          <a class="btn btn--ghost" href="#flavours">شوف النكهات</a>
+        </div>
+        <ul class="micro">
+          <li>توصيل مجاني فوق ٥٠٠ ج.م</li>
+          <li>دفع عند الاستلام</li>
+          <li>تحميص بتاريخ اليوم</li>
+        </ul>
+      </div>
+
+      <div class="hero__stage">
+        <div class="phone phone--hero">
+          <div class="phone__screen">
+            <div class="app">
+              <div class="app__top">
+                <span class="app__brand">T<span class="brand__amp">&amp;</span>T</span>
+                <span class="app__title">ابنِ كوبايتك</span>
+              </div>
+              <div class="app__cup" data-cup-mini></div>
+              <div class="app__chips">
+                <span class="chip is-on">إسبريسو</span>
+                <span class="chip is-on">لبن</span>
+                <span class="chip is-on">رغوة</span>
+                <span class="chip is-on">بندق</span>
+                <span class="chip">كريمة</span>
+                <span class="chip">صوص</span>
+              </div>
+              <div class="app__total">
+                <span>الإجمالي</span>
+                <strong>135 <small>ج.م</small></strong>
+              </div>
+              <div class="app__btn">أضف للطلب</div>
+            </div>
+          </div>
+        </div>
+        <div class="float float--price">
+          <span class="float__k">جاهز في</span>
+          <strong>٢٤ ساعة</strong>
+        </div>
+        <div class="float float--note">
+          <span class="float__dot"></span>
+          <span>تحميص اليوم</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" id="marquee"></div>
+  </div>
+
+  <!-- 3. BUILDER -->
+  <section class="builder" id="builder">
+    <div class="builder__pin">
+      <div class="builder__grid">
+        <div class="builder__text">
+          <p class="eyebrow"><span class="dot"></span> الكوباية</p>
+          <h2 class="h2">كل طبقة <em>بتفرق</em>.</h2>
+          <p class="lede">انزل بالصفحة وشوف الكوباية بتتبني قدامك. كل إضافة بتظهر في القايمة وبتزوّد السعر، لحد ما توصلك جاهزة.</p>
+
+          <ul class="ing" id="ingList">
+            <li data-step="1"><span class="ing__tick" aria-hidden="true"></span><span class="ing__name">كوباية زجاج ٤٠٠ مل</span><span class="ing__dots"></span><span class="ing__price">45</span></li>
+            <li data-step="2"><span class="ing__tick" aria-hidden="true"></span><span class="ing__name">إسبريسو دوبل</span><span class="ing__dots"></span><span class="ing__price">25</span></li>
+            <li data-step="3"><span class="ing__tick" aria-hidden="true"></span><span class="ing__name">لبن مبخّر</span><span class="ing__dots"></span><span class="ing__price">15</span></li>
+            <li data-step="4"><span class="ing__tick" aria-hidden="true"></span><span class="ing__name">رغوة اللبن</span><span class="ing__dots"></span><span class="ing__price">5</span></li>
+            <li data-step="5"><span class="ing__tick" aria-hidden="true"></span><span class="ing__name">شوت نكهة بندق</span><span class="ing__dots"></span><span class="ing__price">12</span></li>
+            <li data-step="6"><span class="ing__tick" aria-hidden="true"></span><span class="ing__name">كريمة مخفوقة</span><span class="ing__dots"></span><span class="ing__price">15</span></li>
+            <li data-step="7"><span class="ing__tick" aria-hidden="true"></span><span class="ing__name">صوص كراميل</span><span class="ing__dots"></span><span class="ing__price">8</span></li>
+            <li data-step="8"><span class="ing__tick" aria-hidden="true"></span><span class="ing__name">غطا حراري</span><span class="ing__dots"></span><span class="ing__price">10</span></li>
+          </ul>
+
+          <div class="total">
+            <span class="total__k">الإجمالي</span>
+            <span class="total__v"><strong id="total">0</strong> <small>ج.م</small></span>
+          </div>
+        </div>
+
+        <div class="builder__stage">
+          <div class="cup" id="cupMain"></div>
+          <p class="builder__hint" id="builderHint">انزل لتبدأ</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. FLAVOURS -->
+  <section class="flavours" id="flavours">
+    <div class="wrap">
+      <div class="sec__head">
+        <p class="eyebrow"><span class="dot"></span> النكهات</p>
+        <h2 class="h2">ست نكهات. <em>واحدة</em> هتعجبك.</h2>
+        <p class="lede">كل علبة ٢٥٠ جم، عربي محمّص، ومطحونة على طلبك. لون الشريط تحت هو النكهة.</p>
+      </div>
+      <div class="tiles" id="tiles"></div>
+      <p class="tiles__note">مش لاقي نكهتك؟ <a href="#cta">اطلب خلطة خاصة</a> — بنحمّصها على مزاجك من ١ كجم.</p>
+    </div>
+  </section>
+
+  <!-- 5. THEMES -->
+  <section class="themes" id="themes">
+    <div class="wrap">
+      <div class="sec__head">
+        <p class="eyebrow"><span class="dot"></span> الشكل</p>
+        <h2 class="h2">شكلها <em>شكلك</em>.</h2>
+        <p class="lede">نفس المنيو، نفس الأسعار، بثلاث أشكال: كريمي، أبيض، وغامق. اختار اللي يشبه براندك، أو سيبها علينا.</p>
+      </div>
+      <div class="phones">
+        <div class="phone phone--sm phone--rot-r">
+          <div class="phone__screen theme-cream" data-mini-menu="cream"></div>
+        </div>
+        <div class="phone phone--sm phone--rot-c">
+          <div class="phone__screen theme-white" data-mini-menu="white"></div>
+        </div>
+        <div class="phone phone--sm phone--rot-l">
+          <div class="phone__screen theme-dark" data-mini-menu="dark"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. ORDER / KITCHEN -->
+  <section class="order" id="order">
+    <div class="wrap">
+      <div class="sec__head sec__head--light">
+        <p class="eyebrow eyebrow--light"><span class="dot"></span> الأوردر</p>
+        <h2 class="h2 h2--light">الأوردر بيوصل. والمحمصة <em>بتشتغل</em>.</h2>
+        <p class="lede lede--light">من المنيو لشاشة المحمصة في ثانية. كل طلب في مرحلته، والوقت بيعدّ لوحده.</p>
+      </div>
+
+      <div class="order__grid">
+        <div class="kds">
+          <div class="kds__bar">
+            <span class="kds__title">محمصة T&amp;T — اليوم</span>
+            <span class="kds__live"><span class="pulse"></span> مباشر</span>
+          </div>
+          <div class="kds__cols">
+            <div class="kds__col">
+              <h4>جديد <span class="kds__count">2</span></h4>
+              <article class="ticket">
+                <div class="ticket__top"><span class="ticket__no">#310</span><span class="ticket__time" data-timer>00:14</span></div>
+                <p class="ticket__items">إسبريسو ٢٥٠ جم<br>كوباية بندق</p>
+                <div class="ticket__act">ابدأ التحميص</div>
+              </article>
+              <article class="ticket">
+                <div class="ticket__top"><span class="ticket__no">#311</span><span class="ticket__time">00:03</span></div>
+                <p class="ticket__items">فرنش فانيلا ٢٥٠ جم</p>
+              </article>
+            </div>
+            <div class="kds__col">
+              <h4>بيتحمّص <span class="kds__count">1</span></h4>
+              <article class="ticket ticket--live">
+                <div class="ticket__top"><span class="ticket__no">#309</span><span class="ticket__time" data-timer>01:02</span></div>
+                <p class="ticket__items">موكا ٢٥٠ جم<br>كراميل ٢٥٠ جم</p>
+                <div class="ticket__bar"><span></span></div>
+              </article>
+            </div>
+            <div class="kds__col">
+              <h4>جاهز <span class="kds__count">1</span></h4>
+              <article class="ticket ticket--done">
+                <div class="ticket__top"><span class="ticket__no">#308</span><span class="ticket__time">02:41</span></div>
+                <p class="ticket__items">تركي ٢٥٠ جم</p>
+                <div class="ticket__act ticket__act--done">جاهز للشحن</div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="order__phone">
+          <div class="phone phone--flat">
+            <div class="phone__screen">
+              <div class="notif">
+                <div class="notif__ico">✓</div>
+                <div>
+                  <strong>طلب رقم 310 اتبعت</strong>
+                  <p>المحمصة استلمت. جاهز خلال ٢٤ ساعة.</p>
+                </div>
+              </div>
+              <div class="notif__ghost"></div>
+              <div class="notif__ghost notif__ghost--2"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7a. LOYALTY -->
+  <section class="loyalty" id="loyalty">
+    <div class="wrap">
+      <div class="sec__head">
+        <p class="eyebrow"><span class="dot"></span> الاشتراك</p>
+        <h2 class="h2">كل كوباية <em>بترجعلك</em>.</h2>
+        <p class="lede">نقاط على كل أوردر، وختم على كل علبة. تسع علب والتاسعة علينا.</p>
+      </div>
+
+      <div class="loyalty__grid">
+        <div class="card card--green">
+          <div class="card__top">
+            <span class="card__brand">T&amp;T</span>
+            <span class="card__pill">نقاطك</span>
+          </div>
+          <div class="card__big">240</div>
+          <p class="card__note">نقطة = ١ ج.م على أوردرك الجاي</p>
+          <div class="card__foot">
+            <span>عضو من ٢٠٢٥</span>
+            <span class="card__level">برونزي</span>
+          </div>
+        </div>
+
+        <div class="card card--cream">
+          <p class="card__label">كارت الأختام</p>
+          <div class="stamps" id="stamps"></div>
+          <p class="card__note">٩ علب = علبة علينا، من أي نكهة.</p>
+        </div>
+
+        <div class="card card--yellow">
+          <p class="card__label">كوبون الترحيب</p>
+          <div class="card__code">T&amp;T10</div>
+          <p class="card__note">١٠٪ على أول اشتراك شهري.</p>
+          <span class="card__dash" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7b. NUMBERS -->
+  <section class="numbers">
+    <div class="wrap numbers__grid">
+      <div class="numbers__list">
+        <div class="num"><strong>24</strong><span>ساعة من الأوردر للتحميص</span></div>
+        <div class="num"><strong>48</strong><span>ساعة توصيل للقاهرة والجيزة</span></div>
+        <div class="num"><strong>0%</strong><span>وسيط بينك وبين المحمصة</span></div>
+      </div>
+      <div class="numbers__card">
+        <div class="tin tin--flat" data-tin="espresso"></div>
+        <p>بنحمّص، بنطحن، وبنشحن في نفس اليوم.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7c. SCORE -->
+  <section class="score">
+    <div class="wrap score__grid">
+      <div class="score__copy">
+        <h2 class="h2">قهوة البيت <em>بتخسر</em> إيه؟</h2>
+        <p class="lede">أربع حاجات بتفرق في الطعم أكتر من سعر العلبة. قيّم قهوتك الحالية في دقيقة.</p>
+        <a class="btn btn--dark" href="#cta"><span>اعمل التقييم</span><span class="btn__dot" aria-hidden="true">←</span></a>
+      </div>
+      <div class="report">
+        <div class="report__head">
+          <span>تقييم القهوة عندك</span>
+          <span class="report__tag">عيّنة</span>
+        </div>
+        <div class="report__body">
+          <div class="donut">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <circle cx="60" cy="60" r="48" fill="none" stroke="rgba(23,19,15,.10)" stroke-width="14"/>
+              <circle cx="60" cy="60" r="48" fill="none" stroke="#C2410C" stroke-width="14" stroke-linecap="round"
+                      stroke-dasharray="301.6" stroke-dashoffset="108.6" transform="rotate(-90 60 60)"/>
+            </svg>
+            <div class="donut__v">64</div>
+          </div>
+          <div class="bars">
+            <div class="bar"><span>الطزاجة</span><i><b style="width:58%"></b></i><em>58</em></div>
+            <div class="bar"><span>الطحنة</span><i><b style="width:71%"></b></i><em>71</em></div>
+            <div class="bar"><span>التخزين</span><i><b style="width:49%"></b></i><em>49</em></div>
+            <div class="bar"><span>التحضير</span><i><b style="width:78%"></b></i><em>78</em></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. FAQ -->
+  <section class="faq" id="faq">
+    <div class="wrap faq__grid">
+      <div class="faq__head">
+        <p class="eyebrow"><span class="dot"></span> أسئلة</p>
+        <h2 class="h2">إجابات <em>مباشرة</em>.</h2>
+      </div>
+      <div class="faq__list" id="faqList">
+        <div class="qa">
+          <button class="qa__q" type="button">التحميص بيوصل امتى؟<span class="qa__ico" aria-hidden="true"></span></button>
+          <div class="qa__a"><p>بنحمّص بعد الأوردر، وبنشحن في ٢٤ ساعة. القاهرة والجيزة بيوصلوا في ٤٨ ساعة، وباقي المحافظات ٧٢.</p></div>
+        </div>
+        <div class="qa">
+          <button class="qa__q" type="button">بتشحنوا فين؟<span class="qa__ico" aria-hidden="true"></span></button>
+          <div class="qa__a"><p>كل محافظات مصر. الشحن مجاني فوق ٥٠٠ ج.م، وتحت كده ٦٠ ج.م.</p></div>
+        </div>
+        <div class="qa">
+          <button class="qa__q" type="button">إيه الفرق بين عربي محمّص وإسبريسو؟<span class="qa__ico" aria-hidden="true"></span></button>
+          <div class="qa__a"><p>عربي محمّص تحميص غامق ومطحون ناعم للفنجان والتركي. الإسبريسو تحميص أوسط وطحنة أنعم من الفلتر، معمول لماكينة ٩ بار.</p></div>
+        </div>
+        <div class="qa">
+          <button class="qa__q" type="button">بتطحنوا ولا حب؟<span class="qa__ico" aria-hidden="true"></span></button>
+          <div class="qa__a"><p>الاتنين. اختار الطحنة في الأوردر: فنجان، تركي، إسبريسو، فلتر، أو حب زي ما هو.</p></div>
+        </div>
+        <div class="qa">
+          <button class="qa__q" type="button">في اشتراك شهري؟<span class="qa__ico" aria-hidden="true"></span></button>
+          <div class="qa__a"><p>أيوه. علبتين أو أربعة في الشهر، بتوصل في نفس اليوم كل شهر، وبتوفر ١٥٪ وتقدر توقف أو تغيّر النكهة في أي وقت.</p></div>
+        </div>
+        <div class="qa">
+          <button class="qa__q" type="button">لو مش عاجبني الطعم؟<span class="qa__ico" aria-hidden="true"></span></button>
+          <div class="qa__a"><p>ابعتلنا وبنستبدلها بعلبة تانية من غير أسئلة، خلال ١٤ يوم من الاستلام.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. CTA -->
+  <section class="cta" id="cta">
+    <div class="cta__tin cta__tin--r" data-tin="caramel" aria-hidden="true"></div>
+    <div class="cta__tin cta__tin--l" data-tin="mocha" aria-hidden="true"></div>
+    <div class="cta__inner">
+      <h2 class="h2 h2--light">ابنِ كوبايتك <em>دلوقتي</em>.</h2>
+      <p class="lede lede--light">توصيل في ٤٨ ساعة، دفع عند الاستلام، وتحميص بتاريخ اليوم.</p>
+      <a class="btn btn--light" href="#flavours"><span>اطلب من الموقع</span><span class="btn__dot" aria-hidden="true">←</span></a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <span class="brand__mark brand__mark--lg">T<span class="brand__amp">&amp;</span>T</span>
+      <p>تحميص على دفعات صغيرة في القاهرة.<br>من غير وسيط، ومن غير مخزون قديم.</p>
+    </div>
+    <div class="footer__col">
+      <h5>المتجر</h5>
+      <a href="#flavours">النكهات</a>
+      <a href="#loyalty">الاشتراك</a>
+      <a href="#builder">ابنِ كوبايتك</a>
+      <a href="#cta">الهدايا</a>
+    </div>
+    <div class="footer__col">
+      <h5>الشركة</h5>
+      <a href="#top">عن T&amp;T</a>
+      <a href="#order">المحمصة</a>
+      <a href="#cta">تواصل معنا</a>
+    </div>
+    <div class="footer__col">
+      <h5>مساعدة</h5>
+      <a href="#faq">الشحن</a>
+      <a href="#faq">الاستبدال</a>
+      <a href="#faq">الأسئلة</a>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <span>© ٢٠٢٦ T&amp;T COFFEE</span>
+    <span>صُنع في القاهرة</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
