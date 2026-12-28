@@ -113,7 +113,8 @@ canvas.steam{position:absolute;left:0;top:-25%;width:100%;height:125%;z-index:40
 #stepTitle{margin-top:6px;font-size:1.12rem;font-weight:700}
 .row{display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap}
 #wheel{position:relative;height:170px;overflow:hidden;touch-action:pan-y;cursor:grab;margin-inline:-16px;
-  user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+  user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;
+  -webkit-mask-image:linear-gradient(180deg,#000 78%,#0000 100%);mask-image:linear-gradient(180deg,#000 78%,#0000 100%)}
 .disc{position:absolute;left:50%;top:6px;width:420px;height:420px;margin-left:-210px;border-radius:50%;
   background:conic-gradient(from 0deg,#3a2617,#251a12 25%,#3a2617 50%,#251a12 75%,#3a2617);
   border:1px solid #4b3520;transition:rotate .5s}
@@ -192,15 +193,19 @@ footer.foot{border-top:1px solid var(--line);margin-top:8px;padding:18px 0 6px}
 .foot small{width:100%;font-size:.76rem;opacity:.6}
 
 @media(min-width:900px){
-  .herogrid{grid-template-columns:1.05fr .95fr;align-items:center;column-gap:28px;padding-top:26px}
-  .herotext{text-align:start}
+  .herogrid{grid-template-columns:1.02fr .98fr;align-items:center;column-gap:36px;padding-top:26px;min-height:min(64vh,620px)}
+  .herotext{text-align:start;grid-column:1;grid-row:1;align-self:end}
+  .herocta{grid-column:1;grid-row:2;align-self:start;margin-top:22px}
+  .herobox{grid-column:2;grid-row:1/span 2}
   .herotext p{margin-inline:0}
   .herocta{align-items:flex-start;margin-top:18px}
-  .herobox{width:min(100%,560px);margin-top:0}
+  .herobox{width:min(100%,620px);margin-top:0}
+  .herotext h1{font-size:clamp(3rem,4.5vw,4.4rem)}
   #builder{max-width:none;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);
     grid-template-areas:'stage head' 'stage tabs' 'stage ctrl' 'stage order';grid-template-rows:auto auto auto 1fr;column-gap:26px}
-  .stage{align-self:start;position:sticky;top:12px}
-  .stage .boxwrap{width:min(100%,62vh,520px)}
+  .stage{align-self:stretch;position:sticky;top:12px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .stage .boxwrap{width:min(100%,58vh,560px);left:auto;translate:none;margin:0 auto}
+  .status{position:static;translate:none;margin-top:14px}
   #wheel{margin-inline:0}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
